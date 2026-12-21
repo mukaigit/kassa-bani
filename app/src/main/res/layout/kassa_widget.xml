@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp"
+    android:background="#FFF4E7">
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="КАССА БАНИ" android:textStyle="bold" android:textSize="16sp" android:textColor="#34251B"/>
+    <TextView android:id="@+id/today" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Сегодня: 0 сом" android:textStyle="bold" android:textSize="20sp" android:textColor="#176B45" android:paddingTop="5dp"/>
+    <TextView android:id="@+id/alltime" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Всего: 0 сом" android:textSize="14sp" android:textColor="#34251B"/>
+    <TextView android:id="@+id/recent" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Последнее: —" android:textSize="12sp" android:textColor="#5B5148" android:paddingTop="4dp" android:paddingBottom="7dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/b1" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:text="1"/>
+        <Button android:id="@+id/b2" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:text="2"/>
+        <Button android:id="@+id/b3" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:text="3"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/b4" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:text="4"/>
+        <Button android:id="@+id/b5" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:text="5"/>
+        <Button android:id="@+id/b6" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:text="6"/>
+    </LinearLayout>
+</LinearLayout>
